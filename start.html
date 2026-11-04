@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="tg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Оғоз — MLOps Academy</title>
+    <meta name="description" content="Оғози омӯзиш дар MLOps Academy." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Навигатсияи асосӣ">
+        <a class="brand" href="index.html" aria-label="MLOps Academy">
+          <span class="brand-mark">M</span>
+          <span>MLOps Academy</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="main-menu">
+          <a href="courses.html">Курсҳо</a>
+          <a href="pricing.html">Тарифҳо</a>
+          <a href="about.html">Дар бораи мо</a>
+        </div>
+        <div class="nav-actions">
+          <button class="lang-button" type="button">TG</button>
+          <button class="theme-button" type="button" aria-label="Иваз кардани ранги саҳифа">☾</button>
+          <a class="button button-light" href="login.html">Ворид шудан</a>
+          <a class="button button-primary active-button" href="start.html">Оғоз</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero compact">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="eyebrow">Оғози омӯзиш</p>
+            <h1>Track-и худро интихоб кунед ва аввалин лабораторияро оғоз намоед</h1>
+            <p>
+              Ҳисоб созед, сатҳи худро интихоб кунед ва фавран ба муҳити браузерӣ
+              ворид шавед. Курси аввал ва лабораторияҳои асосӣ ройгонанд.
+            </p>
+          </div>
+          <form class="signup-card" action="#" method="post">
+            <h2>Ҳисоби ройгон созед</h2>
+            <label>
+              Ном
+              <input type="text" name="name" placeholder="Номи шумо" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Track
+              <select name="track" required>
+                <option value="">Track-ро интихоб кунед</option>
+                <option>Python барои Data Science</option>
+                <option>Machine Learning Engineering</option>
+                <option>MLOps Pipeline дар Production</option>
+                <option>LLMOps ва RAG Systems</option>
+              </select>
+            </label>
+            <button class="button button-primary button-large" type="submit">Оғоз кардан</button>
+            <p>Аллакай ҳисоб доред? <a href="login.html">Ворид шавед</a></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="center-heading">
+            <h2>Дар 10 дақиқа аввал чӣ мекунед</h2>
+            <p>Платформа шуморо аз setup озод мекунад ва рост ба амалия мебарад.</p>
+          </div>
+          <div class="start-steps">
+            <article>
+              <span>01</span>
+              <h3>Муҳит кушода мешавад</h3>
+              <p>Notebook, editor ва terminal дар браузер омода мешаванд.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Dataset мегиред</h3>
+              <p>Вазифа бо маълумоти воқеӣ ва мақсади равшан оғоз мешавад.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Код менависед</h3>
+              <p>Модел ё pipeline месозед ва натиҷаро фавран иҷро мекунед.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Auto-check месанҷад</h3>
+              <p>Платформа натиҷаро санҷида, feedback-и дақиқ медиҳад.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-band">
+        <div class="container split-grid">
+          <div class="section-copy">
+            <p class="eyebrow green">Масири пешниҳодӣ</p>
+            <h2>Агар нав оғоз мекунед, аз Python ва ML Engineering гузаред</h2>
+            <p>
+              Ин роҳ шуморо аз кор бо dataset то deployment-и model API мебарад.
+              Баъд метавонед MLOps Pipeline ё LLMOps-ро интихоб кунед.
+            </p>
+          </div>
+          <div class="timeline-panel">
+            <div><span>1</span><strong>Python ва Pandas</strong><p>Асоси кор бо додаҳо ва notebook workflow.</p></div>
+            <div><span>2</span><strong>Training pipeline</strong><p>Model training, validation ва experiment tracking.</p></div>
+            <div><span>3</span><strong>Deployment</strong><p>FastAPI, Docker, Kubernetes ва monitoring-и аввал.</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MLOps Academy</span></a><p>Платформаи браузерӣ барои омӯзиши MLOps, AI Engineering ва Machine Learning-и мутахассисон.</p></div>
+        <div><h3>Платформа</h3><a href="courses.html">Курсҳо</a><a href="pricing.html">Тарифҳо</a><a href="about.html">Дар бораи мо</a></div>
+        <div><h3>Ресурсҳо</h3><a href="#docs">Ҳуҷҷатҳо</a><a href="#blog">Блог</a><a href="#community">Ҷомеа</a></div>
+        <div><h3>Маълумоти ҳуқуқӣ</h3><a href="#privacy">Сиёсати махфият</a><a href="#terms">Шартҳои хизматрасонӣ</a><a href="#cookies">Cookie Policy</a></div>
+      </div>
+      <div class="container footer-bottom"><span>© 2026 MLOps Academy. Ҳамаи ҳуқуқҳо ҳифз шудаанд.</span><div class="socials"><a href="#">GitHub</a><a href="#">X</a><a href="#">in</a></div></div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

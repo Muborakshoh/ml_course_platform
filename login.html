@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ворид шудан — MLOps Academy</title>
+    <meta name="description" content="Ворид шудан ба кабинети MLOps Academy." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Навигатсияи асосӣ">
+        <a class="brand" href="index.html" aria-label="MLOps Academy">
+          <span class="brand-mark">M</span>
+          <span>MLOps Academy</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="main-menu">
+          <a href="courses.html">Курсҳо</a>
+          <a href="pricing.html">Тарифҳо</a>
+          <a href="about.html">Дар бораи мо</a>
+        </div>
+        <div class="nav-actions">
+          <button class="lang-button" type="button">TG</button>
+          <button class="theme-button" type="button" aria-label="Иваз кардани ранги саҳифа">☾</button>
+          <a class="button button-light active-button" href="login.html">Ворид шудан</a>
+          <a class="button button-primary" href="start.html">Оғоз</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="auth-page">
+      <section class="auth-shell container">
+        <div class="auth-copy">
+          <p class="eyebrow">Кабинети донишҷӯ</p>
+          <h1>Ба MLOps Academy ворид шавед</h1>
+          <p>
+            Пешрафти курсҳо, лабораторияҳо, simulator ва certificate-ҳои худро аз як
+            ҷой идора кунед.
+          </p>
+          <div class="auth-benefits">
+            <span>Notebook-ҳои охирин нигоҳ дошта мешаванд</span>
+            <span>Auto-check history дастрас аст</span>
+            <span>Track ва сертификатҳо дар кабинетанд</span>
+          </div>
+        </div>
+
+        <form class="auth-card" action="#" method="post">
+          <h2>Ворид шудан</h2>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Рамз
+            <input type="password" name="password" placeholder="Рамзи худро ворид кунед" required />
+          </label>
+          <div class="form-row">
+            <label class="check-label">
+              <input type="checkbox" name="remember" />
+              Маро дар хотир дор
+            </label>
+            <a href="#recover">Рамзро фаромӯш кардед?</a>
+          </div>
+          <button class="button button-primary button-large" type="submit">Ворид шудан</button>
+          <p class="form-note">Ҳисоб надоред? <a href="start.html">Ройгон оғоз кунед</a></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
